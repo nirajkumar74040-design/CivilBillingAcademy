@@ -1,2 +1,5 @@
-# CivilBillingAcademy
-Welcome to Civil Billing Academy 🚧  Your Civil Engineering Learning Partner!  Welcome to Civil Billing Academy, your destination for practical Civil Engineering knowledge, Construction Billing and Site Management.  Our channel provides practical knowledge and guidance on:  🏗️ Civil Engineering Basics 📊 Quantity Surveying &amp; Estimation 📋 BOQ Prep
+# CivilBillingAcademy Automation
+Roz 2 Hinglish videos (8-10 min) banakar YouTube pe **private** upload karta hai. Aap check karke public karo.
+Secrets (Settings -> Secrets and variables -> Actions): ANTHROPIC_API_KEY, YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
+Test: Actions tab -> "Daily CivilBillingAcademy videos" -> Run workflow.
+Topics badalne ke liye topics.txt edit karo.
